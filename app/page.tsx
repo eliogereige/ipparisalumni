@@ -1,12 +1,13 @@
 import Image from "next/image";
 import { BannerStrip } from "@/components/BannerStrip";
+import { assetPath } from "@/lib/asset-path";
 
 export default function HomePage() {
   return (
     <>
       <section className="hero-banner hero-banner--image-only" aria-label="Home">
         <Image
-          src="/images/homeHero.jpg"
+          src={assetPath("/images/homeHero.jpg")}
           alt=""
           width={1280}
           height={340}

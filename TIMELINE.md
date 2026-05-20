@@ -4,6 +4,12 @@ Chronological log of substantive changes in this repository (newest first).
 
 ---
 
+## 2026-05-20 21:00 UTC
+
+**Fix broken images on GitHub Pages**
+
+Images were in the repo but HTML used `/images/...` without the `/ipparisalumni` base path. Added `lib/asset-path.ts` and wired all `next/image` sources through it so production builds resolve to `/ipparisalumni/images/...`.
+
 ## 2026-05-20 20:00 UTC
 
 **GitHub Pages deployment for public site URL**

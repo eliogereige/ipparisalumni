@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { BannerStrip } from "@/components/BannerStrip";
 import { HeroBanner } from "@/components/HeroBanner";
+import { assetPath } from "@/lib/asset-path";
 import { CONTACT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -29,7 +30,7 @@ const MEMBER_SCHOOL_ASSOCIATIONS = [
 export default function AboutUsPage() {
   return (
     <>
-      <HeroBanner imageSrc="/images/about-us-hero.jpg" title="About Us" />
+      <HeroBanner imageSrc={assetPath("/images/about-us-hero.jpg")} title="About Us" />
 
       <BannerStrip>About the Association</BannerStrip>
       <section className="content-section content-section--centered">
@@ -52,7 +53,7 @@ export default function AboutUsPage() {
         <div className="governance-grid">
           <div className="governance-card">
             <Image
-              src="/images/about-us-15.jpg"
+              src={assetPath("/images/about-us-15.jpg")}
               alt=""
               width={200}
               height={200}
@@ -76,7 +77,7 @@ export default function AboutUsPage() {
           </div>
           <div className="governance-card">
             <Image
-              src="/images/about-us-16.jpg"
+              src={assetPath("/images/about-us-16.jpg")}
               alt=""
               width={200}
               height={200}

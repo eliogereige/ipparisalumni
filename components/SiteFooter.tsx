@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { assetPath } from "@/lib/asset-path";
 import { CONTACT_EMAIL, SOCIAL } from "@/lib/site";
 
 export function SiteFooter() {
@@ -22,7 +23,7 @@ export function SiteFooter() {
               aria-label="LinkedIn"
             >
               <Image
-                src="/images/home-2.jpg"
+                src={assetPath("/images/home-2.jpg")}
                 alt="LinkedIn"
                 width={48}
                 height={48}
@@ -35,7 +36,7 @@ export function SiteFooter() {
               aria-label="Facebook"
             >
               <Image
-                src="/images/home-3.jpg"
+                src={assetPath("/images/home-3.jpg")}
                 alt="Facebook"
                 width={48}
                 height={48}

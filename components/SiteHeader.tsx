@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { assetPath } from "@/lib/asset-path";
 import { NAV_ITEMS, SITE_NAME } from "@/lib/site";
 
 export function SiteHeader() {
@@ -12,7 +13,7 @@ export function SiteHeader() {
     <header className="site-header">
       <Link href="/" className="site-header__brand">
         <Image
-          src="/images/logo.jpg"
+          src={assetPath("/images/logo.jpg")}
           alt=""
           width={48}
           height={60}

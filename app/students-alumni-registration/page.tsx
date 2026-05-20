@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { BannerStrip } from "@/components/BannerStrip";
 import { HeroBanner } from "@/components/HeroBanner";
+import { assetPath } from "@/lib/asset-path";
 import { FORM_LINK_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -12,7 +13,7 @@ export default function StudentsAlumniRegistrationPage() {
   return (
     <>
       <HeroBanner
-        imageSrc="/images/registration-hero-banner.jpg"
+        imageSrc={assetPath("/images/registration-hero-banner.jpg")}
         title="Students & Alumni"
       />
 
@@ -33,7 +34,7 @@ export default function StudentsAlumniRegistrationPage() {
         </p>
         <div className="registration-qr">
           <Image
-            src="/images/registration-qr.jpg"
+            src={assetPath("/images/registration-qr.jpg")}
             alt="QR code for sign-up form"
             width={280}
             height={280}

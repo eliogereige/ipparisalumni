@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BannerStrip } from "@/components/BannerStrip";
 import { HeroBanner } from "@/components/HeroBanner";
+import { assetPath } from "@/lib/asset-path";
 import { CONTACT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -11,7 +12,7 @@ export default function IndustryPartnersPage() {
   return (
     <>
       <HeroBanner
-        imageSrc="/images/industry-partners-hero.jpg"
+        imageSrc={assetPath("/images/industry-partners-hero.jpg")}
         title="Industry Partners"
       />
       <BannerStrip>Coming soon</BannerStrip>
